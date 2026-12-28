@@ -1,0 +1,12 @@
+Package: iStereo1542
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 15.4-2
+Author: Yoshitaka Adachi
+Maintainer: The package maintainer adachi.yoshitaka.r6@f.mail.nagoya-u.ac.jp
+Description: More about what it does (maybe more than one line).
+    Continuation lines should be indented.
+License: MIT + file LICESENSE
+Encoding: UTF-8
+LazyData: true
+Config/roxygen2/version: 8.1.2
